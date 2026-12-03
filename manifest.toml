@@ -7,7 +7,7 @@ name = "Nextcloud Whiteboard"
 description.en = "The official whiteboard app for Nextcloud. Create and share whiteboards with real-time collaboration."
 description.fr = "L'application de tableau blanc officielle pour Nextcloud. Créez et partagez des tableaux blancs avec une collaboration en temps réel."
 
-version = "2.1.2~ynh1"
+version = "2.1.3~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -53,8 +53,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/nextcloud/whiteboard/archive/refs/tags/v2.1.2.tar.gz"
-    sha256 = "873e4920fed5712b2ab8542118a08c5e7924589179307c3e67e8843990945c16"
+    url = "https://github.com/nextcloud/whiteboard/archive/refs/tags/v2.1.3.tar.gz"
+    sha256 = "99f0b4da5677b84ec6ebb9cf628be6c23737d4db352b196826bdd7031bf19557"
 
     autoupdate.strategy = "latest_github_tag"
 
